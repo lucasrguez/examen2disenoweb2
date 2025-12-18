@@ -1,0 +1,85 @@
+.demo-card-header-pic .card-header {
+  height: 40vw;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+}
+
+.demo-card-header-pic .card-content-padding .date {
+  color: #8e8e93;
+}
+
+.promos {
+  height: auto;
+  width: 300px;
+  border-radius: 30px;
+}
+
+.item {
+  color: white !important;
+  padding-top: 20px;
+  padding-bottom: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+  text-align: center;
+  border-radius: 30px;
+  background-color: #1C1C1E;
+  width: 180px;
+}
+
+.itemburger {
+  color: black !important;
+  padding-top: 20px;
+  padding-bottom: 10px;
+  padding-left: 5px;
+  padding-right: 5px;
+  text-align: center;
+  border-radius: 30px;
+  background-color: rgb(151, 151, 151);
+  width: 170px;
+}
+
+.pizzas {
+  display: flex;
+  /* Arrange children in a flexible box layout */
+  overflow-x: auto;
+  /* Enable horizontal scrolling */
+  /* Optional: Add momentum scrolling for touch devices */
+  -webkit-overflow-scrolling: touch;
+  gap: 16px;
+  /* Add space between images */
+  padding: 10px;
+}
+
+.promociones {
+  display: flex;
+  /* Arrange children in a flexible box layout */
+  overflow-x: auto;
+  /* Enable horizontal scrolling */
+  /* Optional: Add momentum scrolling for touch devices */
+  -webkit-overflow-scrolling: touch;
+  gap: 16px;
+  /* Add space between images */
+  padding: 10px;
+}
+
+.tamanos {
+  border-radius: 100px !important;
+  background-color: #1A1A1A;
+  margin-left: 25px;
+  margin-right: 25px;
+}
+
+.precio {
+  font-size: 25px;
+  color: white;
+}
+
+.iconoside {
+  color: white;
+  background-color: black;
+  border-radius: 10px;
+  margin-left: 20px;
+  margin-top: 15px;
+  padding: 5px 5px 5px 5px;
+}
